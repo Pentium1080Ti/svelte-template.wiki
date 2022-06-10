@@ -1,0 +1,1 @@
+See the [static adapter](https://kit.svelte.dev/docs/adapters#supported-environments-static-sites=)
